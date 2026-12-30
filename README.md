@@ -7,6 +7,11 @@ Uma barra extra para Windows que você monta do seu jeito. Ela convive com a bar
 - 6 modelos, 3 tamanhos e 15 cores prontas (ou crie a sua), em cima, embaixo ou dos lados
 - Sites favoritos, jogos do Steam e opções suas no menu de cada app
 - Notas rápidas, guardadas no PC, na nuvem ou nos dois
+- Som rápido: troca a saída e muda o volume de cada app
+- Cores que acompanham o papel de parede, ou mudam de dia e de noite
+- Limpeza: mostra o que ocupa cada disco e esvazia a lixeira
+- Bateria de aparelhos Bluetooth e controles de Xbox
+- Preparar para jogar: pede para os apps que você escolher fecharem, e abre de novo depois
 - Página com todos os apps instalados, com busca e filtro por disco
 - Cópia de segurança para trocar de PC
 - Fecha sozinha quando abre um jogo da sua lista, e volta depois
