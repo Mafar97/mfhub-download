@@ -1,0 +1,26 @@
+# Publica uma versão do MFHub.
+# Quem publica empurra uma branch "release/<versão>" com MFHub.exe, VERSION, SHA256 e NOTES.md.
+# A automação confere o arquivo, cria a release vX.Y.Z e apaga a branch.
+name: Publicar versão
+on:
+  push:
+    branches: ['release/**']
+permissions:
+  contents: write
+jobs:
+  publicar:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Conferir e criar a release
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: |
+          set -euo pipefail
+          V="$(tr -d '[:space:]' < VERSION)"
+          [[ "$V" =~ ^[0-9]+\.[0-9]+\.[0-9]+$ ]] || { echo "VERSION inválida: $V"; exit 1; }
+          echo "$(tr -d '[:space:]' < SHA256)  MFHub.exe" | sha256sum -c -
+          gh release create "v$V" MFHub.exe --title "MFHub $V" --notes-file NOTES.md --target main --latest
+      - name: Apagar a branch temporária
+        if: success()
+        run: git push origin --delete "$GITHUB_REF_NAME"

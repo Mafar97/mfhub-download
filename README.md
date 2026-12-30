@@ -1,0 +1,29 @@
+# MFHub
+
+Uma barra extra para Windows que você monta do seu jeito. Ela convive com a barra normal e aparece com **Ctrl+Alt+B**.
+
+- Copiar, colar, recortar e print sem sair do app em que você está
+- Seus apps em um lugar só, com menus que abrem ao passar o mouse
+- 3 estilos, 3 tamanhos, várias cores, em cima ou dos lados
+- Fecha sozinha quando abre um jogo da sua lista, e volta depois
+- Se atualiza sozinho
+
+## Baixar
+
+1. Baixe o **[MFHub.exe](../../releases/latest/download/MFHub.exe)**.
+2. Coloque numa pasta fixa, por exemplo `Documentos\MFHub`, e abra.
+
+Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**. Isso aparece porque o programa ainda não tem assinatura digital.
+
+## Precisa de
+
+- Windows 10 ou 11 (64 bits)
+- .NET 10 Desktop Runtime (x64). Se faltar, o Windows oferece o download ao abrir.
+
+## Jogos online
+
+Alguns jogos usam programas antitrapaça que podem desconfiar de apps que ficam por cima da tela. O MFHub já vem com uma lista de jogos em que ele fecha. Coloque nela todo jogo online que você joga. Isso diminui o risco, mas não garante como cada jogo reage.
+
+## Privacidade
+
+As configurações ficam só no seu PC. O MFHub só usa a internet para procurar versões novas aqui no GitHub, e dá para desligar em Ajustes.
