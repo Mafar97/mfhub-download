@@ -6,6 +6,8 @@ Uma barra extra para Windows que você monta do seu jeito. Ela convive com a bar
 - Seus apps em um lugar só, com menus que abrem ao passar o mouse
 - 6 modelos, 3 tamanhos e 15 cores prontas (ou crie a sua), em cima, embaixo ou dos lados
 - Sites favoritos, jogos do Steam e opções suas no menu de cada app
+- Notas rápidas, guardadas no PC, na nuvem ou nos dois
+- Página com todos os apps instalados, com busca e filtro por disco
 - Cópia de segurança para trocar de PC
 - Fecha sozinha quando abre um jogo da sua lista, e volta depois
 - Se atualiza sozinho
@@ -28,4 +30,4 @@ Alguns jogos usam programas antitrapaça que podem desconfiar de apps que ficam 
 
 ## Privacidade
 
-As configurações ficam só no seu PC. O MFHub só usa a internet para procurar versões novas aqui no GitHub, e dá para desligar em Ajustes.
+As configurações ficam só no seu PC. As notas também, a não ser que você escolha guardar na pasta da sua nuvem (Google Drive, OneDrive, Dropbox ou iCloud). O MFHub só usa a internet para procurar versões novas aqui no GitHub, e dá para desligar em Ajustes.
