@@ -4,7 +4,9 @@ Uma barra extra para Windows que você monta do seu jeito. Ela convive com a bar
 
 - Copiar, colar, recortar e print sem sair do app em que você está
 - Seus apps em um lugar só, com menus que abrem ao passar o mouse
-- 3 estilos, 3 tamanhos, várias cores, em cima ou dos lados
+- 6 modelos, 3 tamanhos e 15 cores prontas (ou crie a sua), em cima, embaixo ou dos lados
+- Sites favoritos, jogos do Steam e opções suas no menu de cada app
+- Cópia de segurança para trocar de PC
 - Fecha sozinha quando abre um jogo da sua lista, e volta depois
 - Se atualiza sozinho
 
