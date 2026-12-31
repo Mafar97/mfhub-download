@@ -15,6 +15,7 @@ Uma barra extra para Windows que você monta do seu jeito. Ela convive com a bar
 - Página com todos os apps instalados, com busca e filtro por disco
 - Cópia de segurança para trocar de PC
 - Fecha sozinha quando abre um jogo da sua lista, e volta depois
+- Em português, inglês, tagalog, espanhol e japonês
 - Se atualiza sozinho
 
 ## Baixar
