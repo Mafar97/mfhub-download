@@ -1,4 +1,8 @@
-# MFHub
+<img src="logo.png" width="96" alt="Logo do MFRHub">
+
+# MFRHub
+
+Antes se chamava MFHub.
 
 Uma barra extra para Windows que você monta do seu jeito. Ela convive com a barra normal e aparece com **Ctrl+Alt+B**.
 
@@ -20,8 +24,8 @@ Uma barra extra para Windows que você monta do seu jeito. Ela convive com a bar
 
 ## Baixar
 
-1. Baixe o **[MFHub.exe](../../releases/latest/download/MFHub.exe)**.
-2. Coloque numa pasta fixa, por exemplo `Documentos\MFHub`, e abra.
+1. Baixe o **[MFRHub.exe](../../releases/latest/download/MFRHub.exe)**.
+2. Coloque numa pasta fixa, por exemplo `Documentos\MFRHub`, e abra.
 
 Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informações** e depois em **Executar assim mesmo**. Isso aparece porque o programa ainda não tem assinatura digital.
 
@@ -32,8 +36,8 @@ Se o Windows mostrar "O Windows protegeu o computador", clique em **Mais informa
 
 ## Jogos online
 
-Alguns jogos usam programas antitrapaça que podem desconfiar de apps que ficam por cima da tela. O MFHub já vem com uma lista de jogos em que ele fecha. Coloque nela todo jogo online que você joga. Isso diminui o risco, mas não garante como cada jogo reage.
+Alguns jogos usam programas antitrapaça que podem desconfiar de apps que ficam por cima da tela. O MFRHub já vem com uma lista de jogos em que ele fecha. Coloque nela todo jogo online que você joga. Isso diminui o risco, mas não garante como cada jogo reage.
 
 ## Privacidade
 
-As configurações ficam só no seu PC. As notas também, a não ser que você escolha guardar na pasta da sua nuvem (Google Drive, OneDrive, Dropbox ou iCloud). O MFHub só usa a internet para procurar versões novas aqui no GitHub, e dá para desligar em Ajustes.
+As configurações ficam só no seu PC. As notas também, a não ser que você escolha guardar na pasta da sua nuvem (Google Drive, OneDrive, Dropbox ou iCloud). O MFRHub só usa a internet para procurar versões novas aqui no GitHub, e dá para desligar em Ajustes.
